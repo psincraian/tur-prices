@@ -1,3 +1,5 @@
+// 2026 revisions: BOE-A-2026-7193 (Apr), BOE-A-2026-14233 (Jul), BOE-A-2026-20389 (Oct).
+// BOE variable rates are in cents/kWh; this table stores euros/kWh before tax.
 export const priceHistory = [
     {
         category: 'TUR1',
@@ -11,7 +13,10 @@ export const priceHistory = [
             {date: '2025-01-01', variableRate: 0.0575, fixedRate: 3.26},
             {date: '2025-04-01', variableRate: 0.0438, fixedRate: 3.26},
             {date: '2025-10-01', variableRate: 0.0450, fixedRate: 3.93},
-            {date: '2026-01-01', variableRate: 0.0426, fixedRate: 3.93}
+            {date: '2026-01-01', variableRate: 0.0426, fixedRate: 3.93},
+            {date: '2026-04-01', variableRate: 0.03822924, fixedRate: 3.93},
+            {date: '2026-07-01', variableRate: 0.04329798, fixedRate: 3.93},
+            {date: '2026-10-01', variableRate: 0.05252590, fixedRate: 3.83}
         ]
     },
     {
@@ -26,7 +31,10 @@ export const priceHistory = [
             {date: '2025-01-01', variableRate: 0.0565, fixedRate: 5.66},
             {date: '2025-04-01', variableRate: 0.0427, fixedRate: 5.66},
             {date: '2025-10-01', variableRate: 0.0429, fixedRate: 8.11},
-            {date: '2026-01-01', variableRate: 0.0405, fixedRate: 8.11}
+            {date: '2026-01-01', variableRate: 0.0405, fixedRate: 8.11},
+            {date: '2026-04-01', variableRate: 0.03613034, fixedRate: 8.11},
+            {date: '2026-07-01', variableRate: 0.04119908, fixedRate: 8.11},
+            {date: '2026-10-01', variableRate: 0.05042762, fixedRate: 8.17}
         ]
     },
     {
@@ -41,7 +49,10 @@ export const priceHistory = [
             {date: '2025-01-01', variableRate: 0.0526, fixedRate: 13.37},
             {date: '2025-04-01', variableRate: 0.0389, fixedRate: 13.37},
             {date: '2025-10-01', variableRate: 0.0394, fixedRate: 18.82},
-            {date: '2026-01-01', variableRate: 0.0371, fixedRate: 18.82}
+            {date: '2026-01-01', variableRate: 0.0371, fixedRate: 18.82},
+            {date: '2026-04-01', variableRate: 0.03268970, fixedRate: 18.82},
+            {date: '2026-07-01', variableRate: 0.03775844, fixedRate: 18.82},
+            {date: '2026-10-01', variableRate: 0.04698799, fixedRate: 19.32}
         ]
     }
 ] as const;
